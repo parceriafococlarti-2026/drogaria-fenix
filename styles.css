@@ -1563,6 +1563,20 @@ h3 {
   font-size: 0.69rem;
 }
 
+.developer-credit a {
+  display: inline-flex;
+  min-height: 30px;
+  align-items: center;
+  margin-left: 3px;
+  color: #e8e2ef;
+  font-weight: 700;
+  transition: color var(--transition);
+}
+
+.developer-credit a:hover {
+  color: var(--brand-gold);
+}
+
 /* Persistent WhatsApp actions */
 .floating-whatsapp {
   position: fixed;

@@ -1,6 +1,6 @@
 "use strict";
 
-const WHATSAPP_NUMBER = "5522998083396";
+const WHATSAPP_NUMBER = "5522998093396";
 const DEFAULT_MESSAGE =
   "Olá! Vim pelo site da Drogaria Fênix e gostaria de consultar a disponibilidade de um produto.";
 
